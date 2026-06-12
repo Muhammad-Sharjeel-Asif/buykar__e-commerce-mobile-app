@@ -1,0 +1,19 @@
+flutter_native_splash:
+  color: "#FFFFFF"
+  color_dark: "#0D0D0D"
+  image: assets/logo/BK_light.png 
+  image_dark: assets/logo/BK_dark.png
+  fullscreen: true
+
+  android_12:
+    color: "#FFFFFF"
+    color_dark: "#0D0D0D"
+
+    image: assets/logo/BK_light.png
+    image_dark: assets/logo/BK_dark.png
+
+    # branding: assets/logo/light_logo.png
+    # branding_dark: assets/logo/dark_logo.png
+    # branding_mode: bottom
+
+  web: false
